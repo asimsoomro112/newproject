@@ -1,4 +1,4 @@
-//new
+//new update
 package com.example;// CryptoAnalyzerBackend.java
 // This Java application serves the frontend HTML, fetches Binance klines,
 // performs calculations for indicators, infers price action concepts,
@@ -1548,4 +1548,5 @@ public class CryptoAnalyzerBackend {
         }
     }
 }
+
 
